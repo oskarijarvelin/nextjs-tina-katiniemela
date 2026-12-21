@@ -1939,10 +1939,10 @@
     tinacms "^3.15.0"
     zod "^3.24.2"
 
-"@tinacms/bridge@^0.3.1":
-  version "0.3.1"
-  resolved "https://registry.yarnpkg.com/@tinacms/bridge/-/bridge-0.3.1.tgz#33dee1eeb1a59ddca1c4886412197dc0e2b3a773"
-  integrity sha512-HgFZGFec+92FvXR5NVinQtPmkidWIubkjyYkNnRWlqFmGbhzIZE6GhMX/RWZ9uNYek6kRQUtpFnGaQeBkXo95Q==
+"@tinacms/bridge@^0.4.0":
+  version "0.4.0"
+  resolved "https://registry.yarnpkg.com/@tinacms/bridge/-/bridge-0.4.0.tgz#c6570ce1ab33bb1cd42f4d848351a4110ae19902"
+  integrity sha512-UsqXQhxhpEFa+qQyTakgpwOYy8dpht90C9cFCAqWImWnWmmk20qBkU1vlYKo6w3Se9QrRDeKFlO2t0cNqHyKHA==
 
 "@tinacms/cli@^4.0.5":
   version "4.0.5"
@@ -5392,14 +5392,7 @@ graphql-language-service@5.7.0, graphql-language-service@^5.3.1:
     nullthrows "^1.0.0"
     vscode-languageserver-types "^3.17.1"
 
-graphql-tag@^2.11.0:
-  version "2.12.6"
-  resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.12.6.tgz#d441a569c1d2537ef10ca3d1633b48725329b5f1"
-  integrity sha512-FdSNcu2QQcWnM2VNvSCCDCVS5PpPqpzgFT8+GXzqJuoDd0CBncxCY278u4mhRO7tMgo2JjgJA5aZ+nWSQ/Z+xg==
-  dependencies:
-    tslib "^2.1.0"
-
-graphql-tag@^2.12.6:
+graphql-tag@^2.11.0, graphql-tag@^2.12.6:
   version "2.12.7"
   resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.12.7.tgz#4c82de0af91679b1940f149819fc8351801ed130"
   integrity sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==
@@ -9164,10 +9157,10 @@ throttle-debounce@^3.0.1:
   resolved "https://registry.yarnpkg.com/throttle-debounce/-/throttle-debounce-3.0.1.tgz#32f94d84dfa894f786c9a1f290e7a645b6a19abb"
   integrity sha512-dTEWWNu6JmeVXY0ZYoPuH5cRIwc0MeGbJwah9KUNYSJwommQpCzTySTpEe8Gs1J23aeWEuAobe4Ag7EHVt/LOg==
 
-tinacms@^3.15.0, tinacms@^3.15.2:
-  version "3.15.2"
-  resolved "https://registry.yarnpkg.com/tinacms/-/tinacms-3.15.2.tgz#12985ea867afd74cfedd1ae9e70c1ca75dbe9eb4"
-  integrity sha512-uKgCQHvNlLmLatn8IueVJLJaZYYaCFKgcR0qEaDUPS+UG2JxdLm5YQNY0NmUmfSa1H+brDteKveVszgd55XbQw==
+tinacms@^3.15.0, tinacms@^3.15.2, tinacms@^3.15.4:
+  version "3.15.4"
+  resolved "https://registry.yarnpkg.com/tinacms/-/tinacms-3.15.4.tgz#2bd0dbe41a91694504eb3ff2da634c2bc3e942f0"
+  integrity sha512-u9u4dwQaWBst4pAhWEBq97tNW/NU/FWGhhqMxpxgm9VXS+F6XjcO9cwKOfC3xCGzYF+iFCRxOtl/gLbAYN4aQw==
   dependencies:
     "@ariakit/react" "^0.4.15"
     "@dnd-kit/core" "^6.1.0"
@@ -9186,7 +9179,7 @@ tinacms@^3.15.0, tinacms@^3.15.2:
     "@radix-ui/react-tooltip" "^1.2.11"
     "@react-hook/window-size" "^3.1.1"
     "@tanstack/react-table" "^8.21.3"
-    "@tinacms/bridge" "^0.3.1"
+    "@tinacms/bridge" "^0.4.0"
     "@tinacms/mdx" "^2.4.2"
     "@tinacms/schema-tools" "^2.11.0"
     "@tinacms/search" "^1.2.26"
