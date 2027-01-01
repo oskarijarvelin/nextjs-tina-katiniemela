@@ -2064,9 +2064,9 @@
   integrity sha512-Q9J4skaueRCTS5Tf2LFGzMdRDmOlDrA11y6EMd8u2/jrzQZw4XMXVhTq9aAbJ6ICmQ5PAzzSdPzMkne/XgJD6w==
 
 "@tinacms/schema-tools@^2.10.1", "@tinacms/schema-tools@^2.11.0":
-  version "2.11.0"
-  resolved "https://registry.yarnpkg.com/@tinacms/schema-tools/-/schema-tools-2.11.0.tgz#23a7a86fe3ad0675191c2d089b4db4b4069a8d56"
-  integrity sha512-bj1f2IYso/atMtTIUzEPvf3VhgMYwRU0tSH+/UW/it/O1RJgKIZeXFCCoGYqHHP9+x3uaEOn1PGppFn4h40qyg==
+  version "2.11.1"
+  resolved "https://registry.yarnpkg.com/@tinacms/schema-tools/-/schema-tools-2.11.1.tgz#3a9cc07025b04ad243648ba9ac70b386a63dde7a"
+  integrity sha512-SIKPuekg2KwqZJBMAXcYJA832VsoXdOteYSoEe9qNokeERkFia/c3fjQ4PeuKKfSbfmwLc4d/3NTjEhytJXF9A==
   dependencies:
     picomatch-browser "2.2.6"
     url-pattern "^1.0.3"
